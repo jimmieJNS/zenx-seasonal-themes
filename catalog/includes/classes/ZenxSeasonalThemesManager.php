@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Seasonal Themes — holiday/season decorations that switch
  * themselves on and off by date. Decorations only: the store layout,
